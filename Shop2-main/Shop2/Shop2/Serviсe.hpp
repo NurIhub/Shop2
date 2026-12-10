@@ -11,8 +11,9 @@
 void Getline(std::wstring& str);
 bool IsNumber(const std::wstring& str);
 bool IsNotSame(const std::wstring& chooseName, std::wstring* nameArr, size_t commonSize);
-
 __forceinline void Err()
+
+
 {
 	std::wcout << L"Некорректный ввод\n";
 	system("pause");
@@ -37,24 +38,6 @@ void ArrPushBack(ArrType*& arr, size_t size)
 		temp[i] = arr[i];
 	}
 	std::swap(arr, temp);
-	delete[] temp;
+	delete[]temp;
 }
-
-template <class ArrType>
-void ArrDeleteByIndex(ArrType*& arr, size_t size, size_t index)
-{
-	size--;
-	ArrType* temp = new ArrType[size];
-	for (size_t i = 0, j = 0; i < size; i++, j++)
-	{
-		if (j == index)
-		{
-			j++;
-		}
-		temp[i] = arr[j];
-	}
-	std::swap(arr, temp);
-	delete[] temp;
-}
-
-#endif // !_SERVICE_HPP_
+#endif 

@@ -1,7 +1,6 @@
 #ifndef _AUTHORIZATION_HPP_
 #define _AUTHORIZATION_HPP_
 
-#include "Accounts.hpp"
 #include "Storage.hpp"
 
 void Start();
@@ -12,4 +11,4 @@ void SuperAdminMenu();
 void AdminMenu();
 void UserMenu();
 
-#endif // !_AUTHORIZATION_HPP__
+#endif // !_AUTHORIZATION_HPP_

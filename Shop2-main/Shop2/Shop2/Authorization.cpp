@@ -1,5 +1,5 @@
 #include "Authorization.hpp"
-
+#include "Accounts.hpp"
 void Start()
 {
 	while (true)
@@ -86,13 +86,14 @@ void SuperAdminMenu()
 		std::wcout << L"0 - Выход\n";
 		Getline(choose);
 
-		if (choose == L"1")
+		if (choose == L"1" && sizeSt > 0)
 		{
 
 		}
-		else if (choose == L"2")
+		else if (choose == L"2" && sizeSt > 0)
 		{
 			ShowStorage();
+			system("pause");
 		}
 		else if (choose == L"3" && sizeSt > 0)
 		{
@@ -108,11 +109,11 @@ void SuperAdminMenu()
 		}
 		else if (choose == L"6")
 		{
-			ChangeStorage();
+			ChangStorage();
 		}
 		else if (choose == L"7")
 		{
-
+			ChangeAccounts();
 		}
 		else if (choose == L"8")
 		{
